@@ -1,0 +1,6 @@
+import RHCriteriaOnGRH
+
+#print axioms riemannHypothesis
+#print axioms LeanClassics.FCRH.RiemannHypothesis.li_criterion_rhs
+#print axioms LeanClassics.FCRH.RiemannHypothesis.beurling_nyman_criterion_rhs
+#print axioms LeanClassics.FCRH.RiemannHypothesis.weil_positivity_criterion_rhs
